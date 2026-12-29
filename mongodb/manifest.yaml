@@ -31,7 +31,8 @@ spec:
       tier: db
       component: mongodb
   serviceName: mongodb-headless
-  replicas: 3
+  replicas: 1
+  #replicas: 3
   template:
     metadata:
       labels:
